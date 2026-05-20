@@ -2,6 +2,8 @@
 
 ## google colab: https://colab.research.google.com/drive/1EouXZxZdigxP9UhZ_Sj1oxmalDxnHdU7?usp=sharing
 
+## Model: https://drive.google.com/drive/folders/13RG_dXU3regydUCdD4kTFmlvtiTAPE6I?usp=sharing
+
 ## PART 12: Performance Comparison Table
 
 Students MUST create a model comparison based on the 3 sample models used:
